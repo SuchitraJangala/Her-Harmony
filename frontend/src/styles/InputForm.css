@@ -1,0 +1,16 @@
+.submit-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #2196F3; /* blue */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: #1976D2; /* darker blue on hover */
+}
